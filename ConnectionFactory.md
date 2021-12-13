@@ -1,8 +1,9 @@
 The ```SqlConnectionFactory``` is responsible for creating ```SqlConnection```s and creating your database structures the way you defined it in your mapping.
 If you'd want to plug onto an existing database without changing any of its structure you can set createDb to false.
 
-There are multiple ways to instantiate a new SqlConnectionFactory:
+> Make sure the user you defined in your connection string has necessary permissions to create databases if you have set createDb to true.
 
+There are multiple ways to instantiate a new SqlConnectionFactory:
 ## Passing a fluent mapping
 ```c#
 var connectionString = @"Server=myServer\myInstance;Database=myDatabase;User Id=myUser;Password=mySuperSecretPassword";
